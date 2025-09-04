@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Trivia Game</title>
+     
+</head>
+<body>
+    <div class="container">
+        <div class="logo-wrapper">
+            <img src="laptop-dev-mode.svg" alt="Logo" class="logo" />
+        </div>
+        <h1>Trivia Game</h1>
+        <div id="question-counter" class="question-counter">Question 0/10</div>
+        <div id="question">Click "Ask" to get a trivia question about computer science!</div>
+        <div id="choices"></div>
+        <button id="askBtn">Ask</button>
+        <button id="submitBtn" disabled>Submit</button>
+        <div id="feedback"></div>
+        <div id="score">Score: 0</div>
+    </div>
+    <div id="scoreboard">
+        <div id="leaderboard">
+            <h3>Leaderboard</h3>
+            <ul id="leaderboard-list"></ul>
+        </div>
+    </div>
+    <footer>
+        <div class="footer">
+            <h2>&copy; 2025 Sasha's Stuff</h2>
+        </div>
+    </footer>
+    <script src="trivia.js"></script>
+</body>
+</html>

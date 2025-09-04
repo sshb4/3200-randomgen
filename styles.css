@@ -1,0 +1,141 @@
+body {
+    font-family: 'Fira Mono', 'Menlo', 'Monaco', 'Consolas', monospace;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    min-width: 100vw;
+}
+
+.container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 32px 40px;
+    min-width: 340px;
+    text-align: center;
+    position: relative;
+    margin-left: 32px; 
+}
+
+h1 {
+    margin-bottom: 18px;
+    color: #2d3a4a;
+}
+#question {
+    font-size: 1.2em;
+    margin-bottom: 16px;
+    color: #415161;
+}
+
+button {
+    padding: 8px 18px;
+    font-size: 1em;
+    border-radius: 6px;
+    border: none;
+    background: #4f8cff;
+    color: #fff;
+    cursor: pointer;
+    margin: 0 6px;
+
+}
+
+button:disabled {
+    background: #656565;
+    cursor: not-allowed;
+}
+
+#feedback {
+    margin-top: 16px;
+    font-weight: bold;
+    color: #ff1900;
+}
+
+#feedback.correct {
+    color: #00ff6a;
+}
+
+/* Sticky footer styles */
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: #2d3a4a;
+    color: #fff;
+    text-align: center;
+    padding: 12px 0;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+    z-index: 100;
+}
+
+.choice-btn {
+    font-family: inherit;
+    margin: 6px 8px;
+    padding: 8px 18px;
+    font-size: 1rm;
+    border-radius: 6px;
+    border: 1px solid #4f8cff;
+    background: #ffffff;
+    color: #2d3a4a;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.choice-btn:hover {
+    background: #a2a2a2;
+}
+
+#choices {
+    display: flex;
+    justify-content: center;
+    margin: 16px 0;
+}
+
+.logo-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.logo {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.question-counter {
+    position: absolute;
+    top: 24px;
+    right: 32px;
+    font-size: 1em;
+    color: #4f8cff;
+    font-weight: bold;
+}
+
+#scoreboard {
+    margin: 32px auto 0 auto;
+    max-width: 400px;
+    background: #f7f7fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    padding: 18px 24px;
+    text-align: center;
+}
+
+#leaderboard {
+    margin-top: 16px;
+}
+
+#leaderboard-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 1em;
+}
+
+.footer {
+    margin-top: 24px;
+}
